@@ -1,0 +1,791 @@
+JBMC version 6.5.0 (cbmc-6.5.0) 64-bit x86_64 linux
+Trying to load Java main class: Main
+Found Java main class: Main
+Java: added 2377 String or Class constant symbols
+Generating GOTO Program
+Running GOTO functions transformation passes
+Running with 16 object bits, 48 offset bits (default)
+Starting Bounded Model Checking
+Unwinding recursion java::Main.<clinit_wrapper> iteration 1
+Unwinding recursion java::DefaultChannelPipeline.<clinit_wrapper> iteration 1
+Unwinding recursion java::DefaultChannelPipelineNew.<clinit_wrapper> iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding loop java::Main.nondetDefaultChannelPipelineFull:(I)LDefaultChannelPipeline;.0 iteration 1 file Main.java line 149 function java::Main.nondetDefaultChannelPipelineFull:(I)LDefaultChannelPipeline; bytecode-index 38 thread 0
+Unwinding loop java::Main.nondetDefaultChannelPipelineFull:(I)LDefaultChannelPipeline;.0 iteration 2 file Main.java line 149 function java::Main.nondetDefaultChannelPipelineFull:(I)LDefaultChannelPipeline; bytecode-index 38 thread 0
+Unwinding loop java::Main.nondetMap_String_AbstractChannelHandlerContext:(I)LMap;.0 iteration 1 file Main.java line 201 function java::Main.nondetMap_String_AbstractChannelHandlerContext:(I)LMap; bytecode-index 24 thread 0
+Unwinding loop java::Main.nondetMap_String_AbstractChannelHandlerContext:(I)LMap;.0 iteration 2 file Main.java line 201 function java::Main.nondetMap_String_AbstractChannelHandlerContext:(I)LMap; bytecode-index 24 thread 0
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding loop java::Main.equalContexts:(LDefaultChannelPipeline;LDefaultChannelPipelineNew;)Z.0 iteration 1 file Main.java line 218 function java::Main.equalContexts:(LDefaultChannelPipeline;LDefaultChannelPipelineNew;)Z bytecode-index 50 thread 0
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding loop java::Main.check:(LDefaultChannelPipeline;LDefaultChannelPipelineNew;)Z.0 iteration 1 file Main.java line 240 function java::Main.check:(LDefaultChannelPipeline;LDefaultChannelPipelineNew;)Z bytecode-index 25 thread 0
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding loop java::Main.check:(LDefaultChannelPipeline;LDefaultChannelPipelineNew;)Z.0 iteration 2 file Main.java line 240 function java::Main.check:(LDefaultChannelPipeline;LDefaultChannelPipelineNew;)Z bytecode-index 25 thread 0
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Not unwinding loop java::Main.check:(LDefaultChannelPipeline;LDefaultChannelPipelineNew;)Z.0 iteration 3 file Main.java line 240 function java::Main.check:(LDefaultChannelPipeline;LDefaultChannelPipelineNew;)Z bytecode-index 25 thread 0
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding loop java::Main.equalContexts:(LDefaultChannelPipeline;LDefaultChannelPipelineNew;)Z.0 iteration 1 file Main.java line 218 function java::Main.equalContexts:(LDefaultChannelPipeline;LDefaultChannelPipelineNew;)Z bytecode-index 50 thread 0
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding loop java::Main.check:(LDefaultChannelPipeline;LDefaultChannelPipelineNew;)Z.0 iteration 1 file Main.java line 240 function java::Main.check:(LDefaultChannelPipeline;LDefaultChannelPipelineNew;)Z bytecode-index 25 thread 0
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+aborting path on assume(false) at file Main.java line 76 function java::Main.testAddLast0:()V bytecode-index 31 thread 0
+Runtime Symex: 2.09996s
+size of program expression: 11722 steps
+simple slicing removed 6 assignments
+Generated 1338 VCC(s), 235 remaining after simplification
+Runtime Postprocess Equation: 0.00252265s
+Passing problem to string refinement loop with MiniSAT 2.2.1 without simplifier
+converting SSA
+Runtime Convert SSA: 0.183119s
+Running string refinement loop with MiniSAT 2.2.1 without simplifier
+Runtime Post-process: 3.853e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.982e-06s
+138 variables, 587 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.534e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.759e-06s
+138 variables, 587 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.515e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.688e-06s
+133 variables, 262 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.353e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.401e-06s
+133 variables, 262 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.512e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.123e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.225e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.665e-06s
+138 variables, 587 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.609e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.459e-06s
+139 variables, 652 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.421e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.481e-06s
+139 variables, 652 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.809e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.502e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.526e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.3e-06s
+138 variables, 587 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.693e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.722e-06s
+138 variables, 587 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.002e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.142e-06s
+139 variables, 652 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.022e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.812e-06s
+139 variables, 652 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.687e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.656e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.736e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.989e-06s
+138 variables, 587 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.64e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.565e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.573e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.751e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.803e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.757e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.608e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.831e-06s
+133 variables, 262 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.699e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.104e-06s
+133 variables, 262 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.437e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.008e-06s
+133 variables, 262 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.556e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.861e-06s
+133 variables, 262 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.785e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.78e-06s
+133 variables, 262 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+240122 variables, 336000 clauses
+SAT checker: instance is SATISFIABLE
+BV-Refinement: got SAT, and it simulates => SAT
+Total iterations: 1
+Runtime Post-process: 3.157e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.136e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.424e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.839e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.385e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.724e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.855e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.438e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.353e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.183e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.941e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.075e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.849e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.051e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.872e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 2.16e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.656e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.315e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.122e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.025e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.452e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 2.328e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.527e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.006e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.676e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.338e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.772e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.701e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.304e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.355e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 2.323e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.085e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.012e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.583e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.364e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.043e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 9.74e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.07e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.865e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.156e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.463e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.926e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.244e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.476e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 9.15e-07s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 6.35e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.395e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.833e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.594e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.645e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.343e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 9.98e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.441e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.161e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 6.35e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.677e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.193e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 9.34e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.498e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.373e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 7.8e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.031e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.924e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.759e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.587e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.277e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 6.43e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.478e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+240629 variables, 229980 clauses
+SAT checker: instance is UNSATISFIABLE
+BV-Refinement: got UNSAT, and the proof passes => UNSAT
+Total iterations: 1
+Runtime Solver: 1.16686s
+Runtime decision procedure: 1.35197s
+
+** Results:
+[array-create-negative-size.1] Array size should be >= 0: SUCCESS
+[array-create-negative-size.2] Array size should be >= 0: SUCCESS
+[array-create-negative-size.3] Array size should be >= 0: SUCCESS
+[array-create-negative-size.4] Array size should be >= 0: SUCCESS
+[array-create-negative-size.5] Array size should be >= 0: SUCCESS
+[array-create-negative-size.6] Array size should be >= 0: SUCCESS
+[array-create-negative-size.7] Array size should be >= 0: SUCCESS
+[array-create-negative-size.8] Array size should be >= 0: SUCCESS
+[array-create-negative-size.9] Array size should be >= 0: SUCCESS
+function java::java.lang.String.length:()I
+[java::java.lang.String.length:()I.1] assertion: SUCCESS
+
+function java::java.lang.String.startsWith:(Ljava/lang/String;)Z
+[java::java.lang.String.startsWith:(Ljava/lang/String;)Z.1] assertion: SUCCESS
+[java::java.lang.String.startsWith:(Ljava/lang/String;)Z.2] assertion: SUCCESS
+[java::java.lang.String.startsWith:(Ljava/lang/String;)Z.3] assertion: SUCCESS
+[java::java.lang.String.startsWith:(Ljava/lang/String;)Z.4] assertion: SUCCESS
+
+AbstractChannelHandlerContext.java function java::AbstractChannelHandlerContext.<init>:(LDefaultChannelPipeline;LChannelHandlerInvoker;Ljava/lang/String;ZZ)V
+[java::AbstractChannelHandlerContext.<init>:(LDefaultChannelPipeline;LChannelHandlerInvoker;Ljava/lang/String;ZZ)V.null-pointer-exception.1] line 47 Null pointer check: SUCCESS
+[java::AbstractChannelHandlerContext.<init>:(LDefaultChannelPipeline;LChannelHandlerInvoker;Ljava/lang/String;ZZ)V.null-pointer-exception.2] line 50 Null pointer check: SUCCESS
+[java::AbstractChannelHandlerContext.<init>:(LDefaultChannelPipeline;LChannelHandlerInvoker;Ljava/lang/String;ZZ)V.null-pointer-exception.3] line 50 Null pointer check: SUCCESS
+[java::AbstractChannelHandlerContext.<init>:(LDefaultChannelPipeline;LChannelHandlerInvoker;Ljava/lang/String;ZZ)V.null-pointer-exception.4] line 53 Null pointer check: SUCCESS
+[java::AbstractChannelHandlerContext.<init>:(LDefaultChannelPipeline;LChannelHandlerInvoker;Ljava/lang/String;ZZ)V.null-pointer-exception.5] line 53 Null pointer check: SUCCESS
+[java::AbstractChannelHandlerContext.<init>:(LDefaultChannelPipeline;LChannelHandlerInvoker;Ljava/lang/String;ZZ)V.null-pointer-exception.6] line 54 Null pointer check: SUCCESS
+[java::AbstractChannelHandlerContext.<init>:(LDefaultChannelPipeline;LChannelHandlerInvoker;Ljava/lang/String;ZZ)V.null-pointer-exception.7] line 55 Null pointer check: SUCCESS
+[java::AbstractChannelHandlerContext.<init>:(LDefaultChannelPipeline;LChannelHandlerInvoker;Ljava/lang/String;ZZ)V.null-pointer-exception.8] line 57 Null pointer check: SUCCESS
+[java::AbstractChannelHandlerContext.<init>:(LDefaultChannelPipeline;LChannelHandlerInvoker;Ljava/lang/String;ZZ)V.null-pointer-exception.9] line 57 Null pointer check: SUCCESS
+[java::AbstractChannelHandlerContext.<init>:(LDefaultChannelPipeline;LChannelHandlerInvoker;Ljava/lang/String;ZZ)V.null-pointer-exception.10] line 57 Null pointer check: SUCCESS
+[java::AbstractChannelHandlerContext.<init>:(LDefaultChannelPipeline;LChannelHandlerInvoker;Ljava/lang/String;ZZ)V.null-pointer-exception.11] line 59 Null pointer check: SUCCESS
+[java::AbstractChannelHandlerContext.<init>:(LDefaultChannelPipeline;LChannelHandlerInvoker;Ljava/lang/String;ZZ)V.null-pointer-exception.12] line 62 Null pointer check: SUCCESS
+[java::AbstractChannelHandlerContext.<init>:(LDefaultChannelPipeline;LChannelHandlerInvoker;Ljava/lang/String;ZZ)V.null-pointer-exception.13] line 63 Null pointer check: SUCCESS
+
+AbstractChannelHandlerContext.java function java::AbstractChannelHandlerContext.equals:(Ljava/lang/Object;)Z
+[java::AbstractChannelHandlerContext.equals:(Ljava/lang/Object;)Z.bad-dynamic-cast.1] line 91 Dynamic cast check: SUCCESS
+[java::AbstractChannelHandlerContext.equals:(Ljava/lang/Object;)Z.null-pointer-exception.1] line 92 Null pointer check: SUCCESS
+[java::AbstractChannelHandlerContext.equals:(Ljava/lang/Object;)Z.null-pointer-exception.2] line 92 Null pointer check: SUCCESS
+
+AbstractOioChannel.java function java::AbstractOioChannel.<init>:(LChannel;)V
+[java::AbstractOioChannel.<init>:(LChannel;)V.null-pointer-exception.1] line 38 Null pointer check: SUCCESS
+[java::AbstractOioChannel.<init>:(LChannel;)V.null-pointer-exception.2] line 39 Null pointer check: SUCCESS
+[java::AbstractOioChannel.<init>:(LChannel;)V.null-pointer-exception.3] line 40 Null pointer check: SUCCESS
+[java::AbstractOioChannel.<init>:(LChannel;)V.null-pointer-exception.4] line 40 Null pointer check: SUCCESS
+
+ChannelHandlerAdapter.java function java::ChannelHandlerAdapter.isSharable:()Z
+[java::ChannelHandlerAdapter.isSharable:()Z.null-pointer-exception.1] line 48 Null pointer check: SUCCESS
+[java::ChannelHandlerAdapter.isSharable:()Z.null-pointer-exception.2] line 49 Null pointer check: SUCCESS
+
+DefaultChannelHandlerContext.java function java::DefaultChannelHandlerContext.<init>:(LDefaultChannelPipeline;LChannelHandlerInvoker;Ljava/lang/String;LChannelHandler;)V
+[java::DefaultChannelHandlerContext.<init>:(LDefaultChannelPipeline;LChannelHandlerInvoker;Ljava/lang/String;LChannelHandler;)V.null-pointer-exception.1] line 23 Null pointer check: SUCCESS
+[java::DefaultChannelHandlerContext.<init>:(LDefaultChannelPipeline;LChannelHandlerInvoker;Ljava/lang/String;LChannelHandler;)V.null-pointer-exception.2] line 25 Null pointer check: SUCCESS
+[java::DefaultChannelHandlerContext.<init>:(LDefaultChannelPipeline;LChannelHandlerInvoker;Ljava/lang/String;LChannelHandler;)V.null-pointer-exception.3] line 25 Null pointer check: SUCCESS
+[java::DefaultChannelHandlerContext.<init>:(LDefaultChannelPipeline;LChannelHandlerInvoker;Ljava/lang/String;LChannelHandler;)V.null-pointer-exception.4] line 27 Null pointer check: SUCCESS
+
+DefaultChannelHandlerContext.java function java::DefaultChannelHandlerContext.equals:(Ljava/lang/Object;)Z
+[java::DefaultChannelHandlerContext.equals:(Ljava/lang/Object;)Z.bad-dynamic-cast.1] line 38 Dynamic cast check: SUCCESS
+[java::DefaultChannelHandlerContext.equals:(Ljava/lang/Object;)Z.null-pointer-exception.1] line 39 Null pointer check: SUCCESS
+[java::DefaultChannelHandlerContext.equals:(Ljava/lang/Object;)Z.null-pointer-exception.2] line 39 Null pointer check: SUCCESS
+
+DefaultChannelHandlerContext.java function java::DefaultChannelHandlerContext.handler:()LChannelHandler;
+[java::DefaultChannelHandlerContext.handler:()LChannelHandler;.null-pointer-exception.1] line 32 Null pointer check: SUCCESS
+
+DefaultChannelHandlerInvoker.java function java::DefaultChannelHandlerInvoker.<init>:(LEventExecutor;)V
+[java::DefaultChannelHandlerInvoker.<init>:(LEventExecutor;)V.null-pointer-exception.1] line 24 Null pointer check: SUCCESS
+[java::DefaultChannelHandlerInvoker.<init>:(LEventExecutor;)V.null-pointer-exception.2] line 26 Null pointer check: SUCCESS
+[java::DefaultChannelHandlerInvoker.<init>:(LEventExecutor;)V.null-pointer-exception.3] line 26 Null pointer check: SUCCESS
+[java::DefaultChannelHandlerInvoker.<init>:(LEventExecutor;)V.null-pointer-exception.4] line 29 Null pointer check: SUCCESS
+
+DefaultChannelId.java function java::DefaultChannelId.<init>:()V
+[java::DefaultChannelId.<init>:()V.null-pointer-exception.1] line 1 Null pointer check: SUCCESS
+
+DefaultChannelPipeline.java function java::DefaultChannelPipeline$HeadContext.<init>:(LDefaultChannelPipeline;)V
+[java::DefaultChannelPipeline$HeadContext.<init>:(LDefaultChannelPipeline;)V.null-pointer-exception.1] line 973 Null pointer check: SUCCESS
+
+DefaultChannelPipeline.java function java::DefaultChannelPipeline$HeadContext.equals:(Ljava/lang/Object;)Z
+[java::DefaultChannelPipeline$HeadContext.equals:(Ljava/lang/Object;)Z.bad-dynamic-cast.1] line 1033 Dynamic cast check: SUCCESS
+[java::DefaultChannelPipeline$HeadContext.equals:(Ljava/lang/Object;)Z.null-pointer-exception.1] line 1034 Null pointer check: SUCCESS
+[java::DefaultChannelPipeline$HeadContext.equals:(Ljava/lang/Object;)Z.null-pointer-exception.2] line 1034 Null pointer check: SUCCESS
+
+DefaultChannelPipeline.java function java::DefaultChannelPipeline$TailContext.<init>:(LDefaultChannelPipeline;)V
+[java::DefaultChannelPipeline$TailContext.<init>:(LDefaultChannelPipeline;)V.null-pointer-exception.1] line 912 Null pointer check: SUCCESS
+
+DefaultChannelPipeline.java function java::DefaultChannelPipeline$TailContext.equals:(Ljava/lang/Object;)Z
+[java::DefaultChannelPipeline$TailContext.equals:(Ljava/lang/Object;)Z.bad-dynamic-cast.1] line 961 Dynamic cast check: SUCCESS
+[java::DefaultChannelPipeline$TailContext.equals:(Ljava/lang/Object;)Z.null-pointer-exception.1] line 962 Null pointer check: SUCCESS
+[java::DefaultChannelPipeline$TailContext.equals:(Ljava/lang/Object;)Z.null-pointer-exception.2] line 962 Null pointer check: SUCCESS
+
+DefaultChannelPipeline.java function java::DefaultChannelPipeline.<clinit>:()V
+[java::DefaultChannelPipeline.<clinit>:()V.null-pointer-exception.1] line 24 Null pointer check: SUCCESS
+
+DefaultChannelPipeline.java function java::DefaultChannelPipeline.<init>:(LAbstractOioChannel;)V
+[java::DefaultChannelPipeline.<init>:(LAbstractOioChannel;)V.null-pointer-exception.1] line 36 Null pointer check: SUCCESS
+[java::DefaultChannelPipeline.<init>:(LAbstractOioChannel;)V.null-pointer-exception.2] line 40 Null pointer check: SUCCESS
+[java::DefaultChannelPipeline.<init>:(LAbstractOioChannel;)V.null-pointer-exception.3] line 42 Null pointer check: SUCCESS
+[java::DefaultChannelPipeline.<init>:(LAbstractOioChannel;)V.null-pointer-exception.4] line 42 Null pointer check: SUCCESS
+[java::DefaultChannelPipeline.<init>:(LAbstractOioChannel;)V.null-pointer-exception.5] line 43 Null pointer check: SUCCESS
+[java::DefaultChannelPipeline.<init>:(LAbstractOioChannel;)V.null-pointer-exception.6] line 43 Null pointer check: SUCCESS
+[java::DefaultChannelPipeline.<init>:(LAbstractOioChannel;)V.null-pointer-exception.7] line 45 Null pointer check: SUCCESS
+[java::DefaultChannelPipeline.<init>:(LAbstractOioChannel;)V.null-pointer-exception.8] line 45 Null pointer check: SUCCESS
+[java::DefaultChannelPipeline.<init>:(LAbstractOioChannel;)V.null-pointer-exception.9] line 45 Null pointer check: SUCCESS
+[java::DefaultChannelPipeline.<init>:(LAbstractOioChannel;)V.null-pointer-exception.10] line 46 Null pointer check: SUCCESS
+[java::DefaultChannelPipeline.<init>:(LAbstractOioChannel;)V.null-pointer-exception.11] line 46 Null pointer check: SUCCESS
+[java::DefaultChannelPipeline.<init>:(LAbstractOioChannel;)V.null-pointer-exception.12] line 46 Null pointer check: SUCCESS
+
+DefaultChannelPipeline.java function java::DefaultChannelPipeline.addFirst0:(LAbstractChannelHandlerContext;)V
+[java::DefaultChannelPipeline.addFirst0:(LAbstractChannelHandlerContext;)V.null-pointer-exception.1] line 95 Null pointer check: SUCCESS
+[java::DefaultChannelPipeline.addFirst0:(LAbstractChannelHandlerContext;)V.null-pointer-exception.2] line 95 Null pointer check: SUCCESS
+[java::DefaultChannelPipeline.addFirst0:(LAbstractChannelHandlerContext;)V.null-pointer-exception.3] line 96 Null pointer check: SUCCESS
+[java::DefaultChannelPipeline.addFirst0:(LAbstractChannelHandlerContext;)V.null-pointer-exception.4] line 96 Null pointer check: SUCCESS
+[java::DefaultChannelPipeline.addFirst0:(LAbstractChannelHandlerContext;)V.null-pointer-exception.5] line 97 Null pointer check: SUCCESS
+[java::DefaultChannelPipeline.addFirst0:(LAbstractChannelHandlerContext;)V.null-pointer-exception.6] line 98 Null pointer check: SUCCESS
+[java::DefaultChannelPipeline.addFirst0:(LAbstractChannelHandlerContext;)V.null-pointer-exception.7] line 99 Null pointer check: SUCCESS
+[java::DefaultChannelPipeline.addFirst0:(LAbstractChannelHandlerContext;)V.null-pointer-exception.8] line 99 Null pointer check: SUCCESS
+
+DefaultChannelPipeline.java function java::DefaultChannelPipeline.addLast0:(LAbstractChannelHandlerContext;)V
+[java::DefaultChannelPipeline.addLast0:(LAbstractChannelHandlerContext;)V.null-pointer-exception.1] line 143 Null pointer check: SUCCESS
+[java::DefaultChannelPipeline.addLast0:(LAbstractChannelHandlerContext;)V.null-pointer-exception.2] line 143 Null pointer check: SUCCESS
+[java::DefaultChannelPipeline.addLast0:(LAbstractChannelHandlerContext;)V.null-pointer-exception.3] line 144 Null pointer check: SUCCESS
+[java::DefaultChannelPipeline.addLast0:(LAbstractChannelHandlerContext;)V.null-pointer-exception.4] line 145 Null pointer check: SUCCESS
+[java::DefaultChannelPipeline.addLast0:(LAbstractChannelHandlerContext;)V.null-pointer-exception.5] line 145 Null pointer check: SUCCESS
+[java::DefaultChannelPipeline.addLast0:(LAbstractChannelHandlerContext;)V.null-pointer-exception.6] line 146 Null pointer check: SUCCESS
+
+DefaultChannelPipeline.java function java::DefaultChannelPipeline.checkMultiplicity:(LChannelHandlerContext;)V
+[java::DefaultChannelPipeline.checkMultiplicity:(LChannelHandlerContext;)V.null-pointer-exception.1] line 499 Null pointer check: SUCCESS
+[java::DefaultChannelPipeline.checkMultiplicity:(LChannelHandlerContext;)V.bad-dynamic-cast.1] line 501 Dynamic cast check: SUCCESS
+[java::DefaultChannelPipeline.checkMultiplicity:(LChannelHandlerContext;)V.null-pointer-exception.2] line 502 Null pointer check: SUCCESS
+[java::DefaultChannelPipeline.checkMultiplicity:(LChannelHandlerContext;)V.null-pointer-exception.3] line 502 Null pointer check: SUCCESS
+[java::DefaultChannelPipeline.checkMultiplicity:(LChannelHandlerContext;)V.null-pointer-exception.4] line 505 Null pointer check: SUCCESS
+
+DefaultChannelPipelineNew.java function java::DefaultChannelPipelineNew.<clinit>:()V
+[java::DefaultChannelPipelineNew.<clinit>:()V.null-pointer-exception.1] line 24 Null pointer check: SUCCESS
+
+DefaultChannelPipelineNew.java function java::DefaultChannelPipelineNew.<init>:(LAbstractOioChannel;LAbstractChannelHandlerContext;LAbstractChannelHandlerContext;LMap;)V
+[java::DefaultChannelPipelineNew.<init>:(LAbstractOioChannel;LAbstractChannelHandlerContext;LAbstractChannelHandlerContext;LMap;)V.null-pointer-exception.1] line 40 Null pointer check: SUCCESS
+[java::DefaultChannelPipelineNew.<init>:(LAbstractOioChannel;LAbstractChannelHandlerContext;LAbstractChannelHandlerContext;LMap;)V.null-pointer-exception.2] line 41 Null pointer check: SUCCESS
+[java::DefaultChannelPipelineNew.<init>:(LAbstractOioChannel;LAbstractChannelHandlerContext;LAbstractChannelHandlerContext;LMap;)V.null-pointer-exception.3] line 42 Null pointer check: SUCCESS
+[java::DefaultChannelPipelineNew.<init>:(LAbstractOioChannel;LAbstractChannelHandlerContext;LAbstractChannelHandlerContext;LMap;)V.null-pointer-exception.4] line 43 Null pointer check: SUCCESS
+[java::DefaultChannelPipelineNew.<init>:(LAbstractOioChannel;LAbstractChannelHandlerContext;LAbstractChannelHandlerContext;LMap;)V.null-pointer-exception.5] line 44 Null pointer check: SUCCESS
+
+DefaultChannelPipelineNew.java function java::DefaultChannelPipelineNew.addLast0:(LAbstractChannelHandlerContext;)V
+[java::DefaultChannelPipelineNew.addLast0:(LAbstractChannelHandlerContext;)V.null-pointer-exception.1] line 157 Null pointer check: SUCCESS
+[java::DefaultChannelPipelineNew.addLast0:(LAbstractChannelHandlerContext;)V.null-pointer-exception.2] line 157 Null pointer check: SUCCESS
+[java::DefaultChannelPipelineNew.addLast0:(LAbstractChannelHandlerContext;)V.null-pointer-exception.3] line 158 Null pointer check: SUCCESS
+[java::DefaultChannelPipelineNew.addLast0:(LAbstractChannelHandlerContext;)V.null-pointer-exception.4] line 159 Null pointer check: SUCCESS
+[java::DefaultChannelPipelineNew.addLast0:(LAbstractChannelHandlerContext;)V.null-pointer-exception.5] line 159 Null pointer check: SUCCESS
+[java::DefaultChannelPipelineNew.addLast0:(LAbstractChannelHandlerContext;)V.null-pointer-exception.6] line 160 Null pointer check: SUCCESS
+[java::DefaultChannelPipelineNew.addLast0:(LAbstractChannelHandlerContext;)V.null-pointer-exception.7] line 161 Null pointer check: SUCCESS
+[java::DefaultChannelPipelineNew.addLast0:(LAbstractChannelHandlerContext;)V.null-pointer-exception.8] line 161 Null pointer check: SUCCESS
+[java::DefaultChannelPipelineNew.addLast0:(LAbstractChannelHandlerContext;)V.null-pointer-exception.9] line 161 Null pointer check: SUCCESS
+
+DefaultChannelPipelineNew.java function java::DefaultChannelPipelineNew.checkMultiplicity:(LChannelHandlerContext;)V
+[java::DefaultChannelPipelineNew.checkMultiplicity:(LChannelHandlerContext;)V.null-pointer-exception.1] line 512 Null pointer check: SUCCESS
+[java::DefaultChannelPipelineNew.checkMultiplicity:(LChannelHandlerContext;)V.bad-dynamic-cast.1] line 514 Dynamic cast check: SUCCESS
+[java::DefaultChannelPipelineNew.checkMultiplicity:(LChannelHandlerContext;)V.null-pointer-exception.2] line 515 Null pointer check: SUCCESS
+[java::DefaultChannelPipelineNew.checkMultiplicity:(LChannelHandlerContext;)V.null-pointer-exception.3] line 515 Null pointer check: SUCCESS
+[java::DefaultChannelPipelineNew.checkMultiplicity:(LChannelHandlerContext;)V.null-pointer-exception.4] line 518 Null pointer check: SUCCESS
+
+DummyEventExecutor.java function java::DummyEventExecutor.<init>:()V
+[java::DummyEventExecutor.<init>:()V.null-pointer-exception.1] line 8 Null pointer check: SUCCESS
+
+DummyHandler.java function java::DummyHandler.<init>:()V
+[java::DummyHandler.<init>:()V.null-pointer-exception.1] line 1 Null pointer check: SUCCESS
+
+Main.java function java::Main.<clinit>:()V
+[java::Main.<clinit>:()V.null-pointer-exception.1] line 5 Null pointer check: SUCCESS
+
+Main.java function java::Main.check:(LDefaultChannelPipeline;LDefaultChannelPipelineNew;)Z
+[java::Main.check:(LDefaultChannelPipeline;LDefaultChannelPipelineNew;)Z.null-pointer-exception.1] line 231 Null pointer check: SUCCESS
+[java::Main.check:(LDefaultChannelPipeline;LDefaultChannelPipelineNew;)Z.null-pointer-exception.2] line 231 Null pointer check: SUCCESS
+[java::Main.check:(LDefaultChannelPipeline;LDefaultChannelPipelineNew;)Z.null-pointer-exception.3] line 234 Null pointer check: SUCCESS
+[java::Main.check:(LDefaultChannelPipeline;LDefaultChannelPipelineNew;)Z.null-pointer-exception.4] line 238 Null pointer check: SUCCESS
+[java::Main.check:(LDefaultChannelPipeline;LDefaultChannelPipelineNew;)Z.null-pointer-exception.5] line 238 Null pointer check: SUCCESS
+[java::Main.check:(LDefaultChannelPipeline;LDefaultChannelPipelineNew;)Z.null-pointer-exception.6] line 238 Null pointer check: SUCCESS
+[java::Main.check:(LDefaultChannelPipeline;LDefaultChannelPipelineNew;)Z.null-pointer-exception.7] line 240 Null pointer check: SUCCESS
+[java::Main.check:(LDefaultChannelPipeline;LDefaultChannelPipelineNew;)Z.unwind.0] line 240 unwinding assertion loop 0: SUCCESS
+[java::Main.check:(LDefaultChannelPipeline;LDefaultChannelPipelineNew;)Z.null-pointer-exception.8] line 243 Null pointer check: SUCCESS
+[java::Main.check:(LDefaultChannelPipeline;LDefaultChannelPipelineNew;)Z.null-pointer-exception.9] line 243 Null pointer check: SUCCESS
+
+Main.java function java::Main.equalContexts:(LDefaultChannelPipeline;LDefaultChannelPipelineNew;)Z
+[java::Main.equalContexts:(LDefaultChannelPipeline;LDefaultChannelPipelineNew;)Z.null-pointer-exception.1] line 207 Null pointer check: SUCCESS
+[java::Main.equalContexts:(LDefaultChannelPipeline;LDefaultChannelPipelineNew;)Z.null-pointer-exception.2] line 207 Null pointer check: SUCCESS
+[java::Main.equalContexts:(LDefaultChannelPipeline;LDefaultChannelPipelineNew;)Z.null-pointer-exception.3] line 208 Null pointer check: SUCCESS
+[java::Main.equalContexts:(LDefaultChannelPipeline;LDefaultChannelPipelineNew;)Z.null-pointer-exception.4] line 208 Null pointer check: SUCCESS
+[java::Main.equalContexts:(LDefaultChannelPipeline;LDefaultChannelPipelineNew;)Z.null-pointer-exception.5] line 209 Null pointer check: SUCCESS
+[java::Main.equalContexts:(LDefaultChannelPipeline;LDefaultChannelPipelineNew;)Z.null-pointer-exception.6] line 209 Null pointer check: SUCCESS
+[java::Main.equalContexts:(LDefaultChannelPipeline;LDefaultChannelPipelineNew;)Z.null-pointer-exception.7] line 210 Null pointer check: SUCCESS
+[java::Main.equalContexts:(LDefaultChannelPipeline;LDefaultChannelPipelineNew;)Z.null-pointer-exception.8] line 210 Null pointer check: SUCCESS
+[java::Main.equalContexts:(LDefaultChannelPipeline;LDefaultChannelPipelineNew;)Z.assertion.1] line 212 assertion at file Main.java line 212 function java::Main.equalContexts:(LDefaultChannelPipeline;LDefaultChannelPipelineNew;)Z bytecode-index 31: SUCCESS
+[java::Main.equalContexts:(LDefaultChannelPipeline;LDefaultChannelPipelineNew;)Z.null-pointer-exception.9] line 212 Null pointer check: SUCCESS
+[java::Main.equalContexts:(LDefaultChannelPipeline;LDefaultChannelPipelineNew;)Z.null-pointer-exception.10] line 215 Null pointer check: SUCCESS
+[java::Main.equalContexts:(LDefaultChannelPipeline;LDefaultChannelPipelineNew;)Z.null-pointer-exception.11] line 217 Null pointer check: SUCCESS
+[java::Main.equalContexts:(LDefaultChannelPipeline;LDefaultChannelPipelineNew;)Z.null-pointer-exception.12] line 218 Null pointer check: SUCCESS
+
+Main.java function java::Main.nondetContext:(I)LAbstractChannelHandlerContext;
+[java::Main.nondetContext:(I)LAbstractChannelHandlerContext;.null-pointer-exception.1] line 109 Null pointer check: SUCCESS
+[java::Main.nondetContext:(I)LAbstractChannelHandlerContext;.null-pointer-exception.2] line 109 Null pointer check: SUCCESS
+
+Main.java function java::Main.nondetContextFull:(I)LAbstractChannelHandlerContext;
+[java::Main.nondetContextFull:(I)LAbstractChannelHandlerContext;.null-pointer-exception.1] line 115 Null pointer check: SUCCESS
+[java::Main.nondetContextFull:(I)LAbstractChannelHandlerContext;.null-pointer-exception.2] line 115 Null pointer check: SUCCESS
+
+Main.java function java::Main.nondetDefaultChannelPipeline:(I)LDefaultChannelPipeline;
+[java::Main.nondetDefaultChannelPipeline:(I)LDefaultChannelPipeline;.null-pointer-exception.1] line 119 Null pointer check: SUCCESS
+[java::Main.nondetDefaultChannelPipeline:(I)LDefaultChannelPipeline;.null-pointer-exception.2] line 120 Null pointer check: SUCCESS
+[java::Main.nondetDefaultChannelPipeline:(I)LDefaultChannelPipeline;.null-pointer-exception.3] line 126 Null pointer check: SUCCESS
+[java::Main.nondetDefaultChannelPipeline:(I)LDefaultChannelPipeline;.null-pointer-exception.4] line 127 Null pointer check: SUCCESS
+[java::Main.nondetDefaultChannelPipeline:(I)LDefaultChannelPipeline;.null-pointer-exception.5] line 128 Null pointer check: SUCCESS
+
+Main.java function java::Main.nondetDefaultChannelPipelineFull:(I)LDefaultChannelPipeline;
+[java::Main.nondetDefaultChannelPipelineFull:(I)LDefaultChannelPipeline;.null-pointer-exception.1] line 136 Null pointer check: SUCCESS
+[java::Main.nondetDefaultChannelPipelineFull:(I)LDefaultChannelPipeline;.null-pointer-exception.2] line 137 Null pointer check: SUCCESS
+[java::Main.nondetDefaultChannelPipelineFull:(I)LDefaultChannelPipeline;.null-pointer-exception.3] line 145 Null pointer check: SUCCESS
+[java::Main.nondetDefaultChannelPipelineFull:(I)LDefaultChannelPipeline;.null-pointer-exception.4] line 146 Null pointer check: SUCCESS
+[java::Main.nondetDefaultChannelPipelineFull:(I)LDefaultChannelPipeline;.null-pointer-exception.5] line 147 Null pointer check: SUCCESS
+
+Main.java function java::Main.nondetDefaultChannelPipelineNew:(I)LDefaultChannelPipelineNew;
+[java::Main.nondetDefaultChannelPipelineNew:(I)LDefaultChannelPipelineNew;.null-pointer-exception.1] line 183 Null pointer check: SUCCESS
+[java::Main.nondetDefaultChannelPipelineNew:(I)LDefaultChannelPipelineNew;.null-pointer-exception.2] line 183 Null pointer check: SUCCESS
+[java::Main.nondetDefaultChannelPipelineNew:(I)LDefaultChannelPipelineNew;.null-pointer-exception.3] line 183 Null pointer check: SUCCESS
+[java::Main.nondetDefaultChannelPipelineNew:(I)LDefaultChannelPipelineNew;.null-pointer-exception.4] line 183 Null pointer check: SUCCESS
+
+Main.java function java::Main.nondetMap_String_AbstractChannelHandlerContext:(I)LMap;
+[java::Main.nondetMap_String_AbstractChannelHandlerContext:(I)LMap;.null-pointer-exception.1] line 193 Null pointer check: SUCCESS
+[java::Main.nondetMap_String_AbstractChannelHandlerContext:(I)LMap;.null-pointer-exception.2] line 199 Null pointer check: SUCCESS
+[java::Main.nondetMap_String_AbstractChannelHandlerContext:(I)LMap;.null-pointer-exception.3] line 199 Null pointer check: SUCCESS
+
+Main.java function java::Main.testAddLast0:()V
+[java::Main.testAddLast0:()V.1] line 69 no uncaught exception: SUCCESS
+[java::Main.testAddLast0:()V.null-pointer-exception.1] line 73 Null pointer check: SUCCESS
+[java::Main.testAddLast0:()V.null-pointer-exception.2] line 75 Null pointer check: SUCCESS
+[java::Main.testAddLast0:()V.assertion.1] line 76 assertion at file Main.java line 76 function java::Main.testAddLast0:()V bytecode-index 31: SUCCESS
+[java::Main.testAddLast0:()V.null-pointer-exception.3] line 76 Null pointer check: SUCCESS
+
+Map.java function java::Map.<init>:()V
+[java::Map.<init>:()V.null-pointer-exception.1] line 13 Null pointer check: SUCCESS
+[java::Map.<init>:()V.null-pointer-exception.2] line 14 Null pointer check: SUCCESS
+[java::Map.<init>:()V.null-pointer-exception.3] line 15 Null pointer check: SUCCESS
+[java::Map.<init>:()V.null-pointer-exception.4] line 16 Null pointer check: SUCCESS
+[java::Map.<init>:()V.null-pointer-exception.5] line 17 Null pointer check: SUCCESS
+
+Map.java function java::Map.equals:(Ljava/lang/Object;)Z
+[java::Map.equals:(Ljava/lang/Object;)Z.bad-dynamic-cast.1] line 31 Dynamic cast check: SUCCESS
+[java::Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.1] line 32 Null pointer check: SUCCESS
+[java::Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.2] line 32 Null pointer check: SUCCESS
+[java::Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.3] line 32 Null pointer check: SUCCESS
+[java::Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.4] line 33 Null pointer check: SUCCESS
+[java::Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.5] line 33 Null pointer check: SUCCESS
+[java::Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.6] line 33 Null pointer check: SUCCESS
+[java::Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.7] line 34 Null pointer check: SUCCESS
+[java::Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.8] line 34 Null pointer check: SUCCESS
+[java::Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.9] line 34 Null pointer check: SUCCESS
+[java::Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.10] line 35 Null pointer check: SUCCESS
+[java::Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.11] line 35 Null pointer check: SUCCESS
+[java::Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.12] line 35 Null pointer check: SUCCESS
+[java::Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.13] line 38 Null pointer check: SUCCESS
+[java::Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.14] line 38 Null pointer check: SUCCESS
+[java::Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.15] line 38 Null pointer check: SUCCESS
+[java::Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.16] line 39 Null pointer check: SUCCESS
+[java::Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.17] line 39 Null pointer check: SUCCESS
+[java::Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.18] line 39 Null pointer check: SUCCESS
+[java::Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.19] line 40 Null pointer check: SUCCESS
+[java::Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.20] line 40 Null pointer check: SUCCESS
+[java::Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.21] line 40 Null pointer check: SUCCESS
+[java::Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.22] line 41 Null pointer check: SUCCESS
+[java::Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.23] line 41 Null pointer check: SUCCESS
+[java::Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.24] line 41 Null pointer check: SUCCESS
+
+Map.java function java::Map.get:(Ljava/lang/Object;)Ljava/lang/Object;
+[java::Map.get:(Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.1] line 130 Null pointer check: SUCCESS
+[java::Map.get:(Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.2] line 130 Null pointer check: SUCCESS
+[java::Map.get:(Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.3] line 131 Null pointer check: SUCCESS
+[java::Map.get:(Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.4] line 133 Null pointer check: SUCCESS
+[java::Map.get:(Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.5] line 135 Null pointer check: SUCCESS
+[java::Map.get:(Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.6] line 135 Null pointer check: SUCCESS
+[java::Map.get:(Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.7] line 136 Null pointer check: SUCCESS
+
+Map.java function java::Map.object_equals:(Ljava/lang/Object;Ljava/lang/Object;)Z
+[java::Map.object_equals:(Ljava/lang/Object;Ljava/lang/Object;)Z.null-pointer-exception.1] line 23 Null pointer check: SUCCESS
+
+Map.java function java::Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+[java::Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.1] line 59 Null pointer check: SUCCESS
+[java::Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.2] line 60 Null pointer check: SUCCESS
+[java::Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.3] line 61 Null pointer check: SUCCESS
+[java::Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.4] line 64 Null pointer check: SUCCESS
+[java::Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.5] line 64 Null pointer check: SUCCESS
+[java::Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.6] line 65 Null pointer check: SUCCESS
+[java::Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.7] line 66 Null pointer check: SUCCESS
+[java::Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.8] line 67 Null pointer check: SUCCESS
+[java::Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.9] line 70 Null pointer check: SUCCESS
+[java::Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.10] line 71 Null pointer check: SUCCESS
+[java::Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.11] line 72 Null pointer check: SUCCESS
+[java::Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.12] line 75 Null pointer check: SUCCESS
+[java::Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.13] line 75 Null pointer check: SUCCESS
+[java::Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.14] line 76 Null pointer check: SUCCESS
+[java::Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.15] line 77 Null pointer check: SUCCESS
+[java::Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.16] line 78 Null pointer check: SUCCESS
+
+Map.java function java::Map.size:()I
+[java::Map.size:()I.null-pointer-exception.1] line 143 Null pointer check: SUCCESS
+[java::Map.size:()I.null-pointer-exception.2] line 145 Null pointer check: SUCCESS
+
+Utils.java function java::Utils.obj_equals:(Ljava/lang/Object;Ljava/lang/Object;)Z
+[java::Utils.obj_equals:(Ljava/lang/Object;Ljava/lang/Object;)Z.null-pointer-exception.1] line 6 Null pointer check: SUCCESS
+
+java/lang/AssertionError.java function java::java.lang.AssertionError.<init>:()V
+[java::java.lang.AssertionError.<init>:()V.null-pointer-exception.1] line 49 Null pointer check: SUCCESS
+
+java/lang/Class.java function java::java.lang.Class.cproverInitializeClassLiteral:(Ljava/lang/String;ZZZZZZZ)V
+[java::java.lang.Class.cproverInitializeClassLiteral:(Ljava/lang/String;ZZZZZZZ)V.null-pointer-exception.1] line 473 Null pointer check: SUCCESS
+[java::java.lang.Class.cproverInitializeClassLiteral:(Ljava/lang/String;ZZZZZZZ)V.null-pointer-exception.2] line 474 Null pointer check: SUCCESS
+[java::java.lang.Class.cproverInitializeClassLiteral:(Ljava/lang/String;ZZZZZZZ)V.null-pointer-exception.3] line 475 Null pointer check: SUCCESS
+[java::java.lang.Class.cproverInitializeClassLiteral:(Ljava/lang/String;ZZZZZZZ)V.null-pointer-exception.4] line 476 Null pointer check: SUCCESS
+[java::java.lang.Class.cproverInitializeClassLiteral:(Ljava/lang/String;ZZZZZZZ)V.null-pointer-exception.5] line 477 Null pointer check: SUCCESS
+[java::java.lang.Class.cproverInitializeClassLiteral:(Ljava/lang/String;ZZZZZZZ)V.null-pointer-exception.6] line 478 Null pointer check: SUCCESS
+[java::java.lang.Class.cproverInitializeClassLiteral:(Ljava/lang/String;ZZZZZZZ)V.null-pointer-exception.7] line 479 Null pointer check: SUCCESS
+[java::java.lang.Class.cproverInitializeClassLiteral:(Ljava/lang/String;ZZZZZZZ)V.null-pointer-exception.8] line 480 Null pointer check: SUCCESS
+
+java/lang/Class.java function java::java.lang.Class.cproverNondetInitialize:()V
+[java::java.lang.Class.cproverNondetInitialize:()V.null-pointer-exception.1] line 454 Null pointer check: SUCCESS
+[java::java.lang.Class.cproverNondetInitialize:()V.null-pointer-exception.2] line 455 Null pointer check: SUCCESS
+
+java/lang/Class.java function java::java.lang.Class.desiredAssertionStatus:()Z
+[java::java.lang.Class.desiredAssertionStatus:()Z.null-pointer-exception.1] line 421 Null pointer check: SUCCESS
+[java::java.lang.Class.desiredAssertionStatus:()Z.null-pointer-exception.2] line 428 Null pointer check: SUCCESS
+[java::java.lang.Class.desiredAssertionStatus:()Z.null-pointer-exception.3] line 429 Null pointer check: SUCCESS
+[java::java.lang.Class.desiredAssertionStatus:()Z.null-pointer-exception.4] line 430 Null pointer check: SUCCESS
+[java::java.lang.Class.desiredAssertionStatus:()Z.null-pointer-exception.5] line 430 Null pointer check: SUCCESS
+[java::java.lang.Class.desiredAssertionStatus:()Z.null-pointer-exception.6] line 432 Null pointer check: SUCCESS
+
+java/lang/Class.java function java::java.lang.Class.getClassLoader:()Ljava/lang/ClassLoader;
+[java::java.lang.Class.getClassLoader:()Ljava/lang/ClassLoader;.null-pointer-exception.1] line 191 Null pointer check: SUCCESS
+
+java/lang/Class.java function java::java.lang.Class.getName:()Ljava/lang/String;
+[java::java.lang.Class.getName:()Ljava/lang/String;.null-pointer-exception.1] line 158 Null pointer check: SUCCESS
+
+java/lang/Error.java function java::java.lang.Error.<init>:()V
+[java::java.lang.Error.<init>:()V.null-pointer-exception.1] line 58 Null pointer check: SUCCESS
+
+java/lang/Exception.java function java::java.lang.Exception.<init>:(Ljava/lang/String;)V
+[java::java.lang.Exception.<init>:(Ljava/lang/String;)V.null-pointer-exception.1] line 66 Null pointer check: SUCCESS
+
+java/lang/NullPointerException.java function java::java.lang.NullPointerException.<init>:(Ljava/lang/String;)V
+[java::java.lang.NullPointerException.<init>:(Ljava/lang/String;)V.null-pointer-exception.1] line 37 Null pointer check: SUCCESS
+
+java/lang/Object.java function java::java.lang.Object.<init>:()V
+[java::java.lang.Object.<init>:()V.null-pointer-exception.1] line 40 Null pointer check: SUCCESS
+
+java/lang/RuntimeException.java function java::java.lang.RuntimeException.<init>:(Ljava/lang/String;)V
+[java::java.lang.RuntimeException.<init>:(Ljava/lang/String;)V.null-pointer-exception.1] line 36 Null pointer check: SUCCESS
+
+java/lang/String.java function java::java.lang.String.equals:(Ljava/lang/Object;)Z
+[java::java.lang.String.equals:(Ljava/lang/Object;)Z.bad-dynamic-cast.1] line 1573 Dynamic cast check: SUCCESS
+
+java/lang/Throwable.java function java::java.lang.Throwable.<init>:()V
+[java::java.lang.Throwable.<init>:()V.null-pointer-exception.2] line 201 Null pointer check: SUCCESS
+[java::java.lang.Throwable.<init>:()V.null-pointer-exception.1] line 264 Null pointer check: SUCCESS
+[java::java.lang.Throwable.<init>:()V.null-pointer-exception.3] line 266 Null pointer check: SUCCESS
+
+java/lang/Throwable.java function java::java.lang.Throwable.<init>:(Ljava/lang/String;)V
+[java::java.lang.Throwable.<init>:(Ljava/lang/String;)V.null-pointer-exception.2] line 201 Null pointer check: SUCCESS
+[java::java.lang.Throwable.<init>:(Ljava/lang/String;)V.null-pointer-exception.1] line 280 Null pointer check: SUCCESS
+[java::java.lang.Throwable.<init>:(Ljava/lang/String;)V.null-pointer-exception.3] line 282 Null pointer check: SUCCESS
+
+java/util/Random.java function java::java.util.Random.<init>:()V
+[java::java.util.Random.<init>:()V.null-pointer-exception.1] line 116 Null pointer check: SUCCESS
+
+org/cprover/CProverString.java function java::org.cprover.CProverString.equals:(Ljava/lang/String;Ljava/lang/String;)Z
+[java::org.cprover.CProverString.equals:(Ljava/lang/String;Ljava/lang/String;)Z.null-pointer-exception.1] line 159 Null pointer check: SUCCESS
+[java::org.cprover.CProverString.equals:(Ljava/lang/String;Ljava/lang/String;)Z.null-pointer-exception.2] line 159 Null pointer check: SUCCESS
+[java::org.cprover.CProverString.equals:(Ljava/lang/String;Ljava/lang/String;)Z.null-pointer-exception.3] line 159 Null pointer check: SUCCESS
+
+** 0 of 253 failed (1 iterations)
+VERIFICATION SUCCESSFUL

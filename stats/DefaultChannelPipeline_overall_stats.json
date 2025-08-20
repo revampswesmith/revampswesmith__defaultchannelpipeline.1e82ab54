@@ -1,0 +1,16 @@
+{
+    "benchmark": "DefaultChannelPipeline",
+    "passed_tests": [
+        "testConstructor",
+        "testAddFirst0",
+        "testAddBefore0",
+        "testAddAfter0",
+        "testAddLast0",
+        "testRemove0",
+        "testFilterName"
+    ],
+    "total_tests": 7,
+    "jar_path": "/nas/long_context_reasoning/revamp/src/reasoning/gt_benchmarks/DefaultChannelPipeline/build/libs/DefaultChannelPipeline-1.0.jar",
+    "output_dir": "/nas/long_context_reasoning/revamp/src/reasoning/gt_benchmarks/DefaultChannelPipeline/stats",
+    "failed": []
+}
